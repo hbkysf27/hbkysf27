@@ -7,17 +7,23 @@ Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wa
 </h1>
 
 <h3 align="center">
-Software Engineer · MSc AI & Robotics · Cloud · DevOps · Machine Learning
+Software Engineer · C# / .NET & SQL Server · MSc AI & Robotics · Machine Learning
 </h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yusuf-salih-874328167/">
     <img src="https://img.shields.io/badge/Open%20to%20Graduate%20Roles%20in%20the%20UK-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+  <a href="https://www.upwork.com/freelancers/~012313bc1c41183188">
+    <img src="https://img.shields.io/badge/Available%20for%20Freelance-Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white"/>
+  </a>
+  <a href="https://www.credly.com/badges/3e8f4ee5-1d44-423b-8f59-52e363241671">
+    <img src="https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  </a>
 </p>
 
 <p align="center">
-Building scalable systems, deploying AI solutions, and delivering production-ready applications 🚀
+Building reliable .NET and SQL Server systems, and applying machine learning to real problems 🚀
 </p>
 
 </center>
@@ -26,13 +32,18 @@ Building scalable systems, deploying AI solutions, and delivering production-rea
 
 ## 🚀 About Me
 
-- 👨‍💻 Software Engineer with commercial experience in **production-grade systems** (Virtusa)
-- 🎓 **MSc Artificial Intelligence & Robotics** – University of Aberdeen *(2024–2025)*
+- 👨‍💻 Software Engineer with **2 years' commercial experience at Virtusa** *(Jul 2022 – Sep 2024, Associate Engineer → Engineer)* on enterprise application modernisation for Iron Mountain
+  - Wrote and optimised **~100 SQL Server stored procedures** for a secure data-sync platform
+  - Built a **.NET Core Web API + React** proof of concept for upgrading a legacy application
+  - Integrated an **AutoStore robotic warehouse** system using .NET 6, Web API and SQL
+- 🎓 **MSc Artificial Intelligence & Robotics** – University of Aberdeen *(2025–2026)*
+- 🎓 **BSc (Hons) Software Engineering** – University of Plymouth *(2020–2023, 2:1)*
+- 🏅 **AWS Certified Cloud Practitioner**
 - 🤖 Applied ML work spanning **deep learning, NLP, computer vision, and robot programming**
 - ☁️ Strong background in **AWS & Azure cloud ecosystems**
 - ⚙️ Hands-on with **DevOps, CI/CD pipelines, Docker & Kubernetes**
 - 📱 Building **mobile and web applications** with React Native and full-stack stacks
-- 🇬🇧 **Actively seeking Graduate Software / AI / ML Engineer roles in the UK**
+- 🇬🇧 Based in the UK. **Seeking Graduate Software / AI / ML Engineer roles**, and open to freelance work
 
 ---
 
@@ -107,7 +118,7 @@ Building scalable systems, deploying AI solutions, and delivering production-rea
 Accurate real-time car price estimation is difficult for users.
 
 **Solution:**  
-End-to-end ML system deployed as a production mobile application.
+End-to-end ML system with a React Native mobile app, deployed on AWS (BSc final-year project, 2023).
 
 **Key Work:**
 - AWS SageMaker ML model training
@@ -116,8 +127,8 @@ End-to-end ML system deployed as a production mobile application.
 - AWS Amplify, Cognito, S3 integration
 
 **Impact:**
-- Full ML → API → Mobile pipeline
-- Production cloud deployment experience
+- Random forest model selected, **R² ≈ 0.94**
+- Full ML → API → Mobile pipeline on AWS
 
 </td>
 
@@ -168,11 +179,12 @@ Applied ML, NLP, Computer Vision & Robotics
 - Activity classification on MSCOCO images (deep learning)
 - NLP analysis of the Spoken BNC2014 corpus (text mining)
 - Decision Trees, Naïve Bayes & Neural Networks for robot task learning
-- Gesture-based control for collaborative robots (MSc project)
+- Gesture-based control for collaborative robots (MSc dissertation, **93.3% test accuracy**, MediaPipe + CoppeliaSim)
+- Human activity recognition from sensor time-series in PyTorch (BiLSTM **~94% accuracy, ~0.97 AUROC**)
 - Multi-agent Q-learning system design
 
 **Impact:**
-- Research-level AI work with real-world robotics applications
+- Applied AI work with real-world robotics applications
 - Strong foundation across ML, NLP, and autonomous systems
 
 </td>
